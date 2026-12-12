@@ -3,6 +3,7 @@ import SwiftUI
 /// はじめの 3 ページ：拍で編む → 3 つの編み方 → 穴とほつれ（記録は端末の中だけ）
 struct OnboardingView: View {
     @Environment(AppModel.self) private var app
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var page: Int
 
     init(startPage: Int = 0) {
@@ -70,13 +71,18 @@ struct OnboardingView: View {
     private var illustration: some View {
         switch page {
         case 0:
-            let sample = Self.sample()
-            HStack(spacing: 12) {
-                SweaterView(stitches: sample.0.stitches, results: sample.1.results, palette: .berry, showNeedle: true)
-                Canvas { ctx, size in
-                    LaneDrawing(chart: sample.0, session: sample.1, time: sample.0.notes[40].time - 0.6).draw(&ctx, size: size)
+            // 動く見本：4 秒ごとにくり返し、自動の弾き手が 1 目ずつ編む（撮影・動きを減らす設定では止まった絵）
+            TimelineView(.animation(minimumInterval: 1.0 / 30, paused: app.options.calm || reduceMotion)) { timeline in
+                let loop = (app.options.calm || reduceMotion) ? 3.4 : timeline.date.timeIntervalSinceReferenceDate.truncatingRemainder(dividingBy: 4)
+                let sample = Self.sample(extra: loop)
+                HStack(spacing: 12) {
+                    SweaterView(stitches: sample.0.stitches, results: sample.1.results, palette: .berry, showNeedle: true)
+                    Canvas { ctx, size in
+                        LaneDrawing(chart: sample.0, session: sample.1, time: sample.2,
+                                    lastEvent: nil, lastEventTime: -10).draw(&ctx, size: size)
+                    }
+                    .feltPlate()
                 }
-                .feltPlate()
             }
         case 1:
             HStack(spacing: 12) {
@@ -93,12 +99,15 @@ struct OnboardingView: View {
     }
 
     /// 見本：1 曲目を 40 目まで編んだところ
-    static func sample() -> (Chart, KnitSession) {
-        let chart = Catalog.songs[0].chart(.normal)
+    static let sampleChart = Catalog.songs[0].chart(.normal)
+
+    static func sample(extra: Double) -> (Chart, KnitSession, Double) {
+        let chart = sampleChart
+        let time = chart.notes[30].time + extra
         var session = KnitSession(chart: chart)
         var rng = SeededRandom(seed: 1)
-        session.autoplay(until: chart.notes[40].time, rng: &rng)
-        return (chart, session)
+        session.autoplay(until: time, rng: &rng)
+        return (chart, session, time)
     }
 
     private func kindCard(_ kind: StitchKind, _ gesture: LocalizedStringKey, _ name: LocalizedStringKey) -> some View {

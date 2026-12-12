@@ -204,7 +204,7 @@ struct PlayView: View {
                 LaneView(model: model)
                 GeometryReader { proxy in
                     judgmentLabel
-                        .position(x: proxy.size.width * 0.2 + 18, y: proxy.size.height * 0.5 - 56)
+                        .position(x: proxy.size.width * 0.2 + 18, y: proxy.size.height * 0.5 - 46)
                 }
                 .allowsHitTesting(false)
             }

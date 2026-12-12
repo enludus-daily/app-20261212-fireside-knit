@@ -11,13 +11,15 @@ struct HomeView: View {
             Theme.roomBackground().ignoresSafeArea()
             if hSize == .regular {
                 HStack(alignment: .top, spacing: 20) {
-                    VStack(spacing: 14) {
-                        header
-                        RoomScene()
-                            .frame(height: 230)
-                        dailyCard
-                        winterStrip
-                        Spacer(minLength: 0)
+                    ScrollView {
+                        VStack(spacing: 14) {
+                            header
+                            RoomScene()
+                                .frame(height: 200)
+                            dailyCard
+                            winterStrip
+                        }
+                        .padding(.bottom, 20)
                     }
                     .frame(maxWidth: .infinity)
                     ScrollView {
@@ -26,8 +28,8 @@ struct HomeView: View {
                     }
                     .frame(maxWidth: .infinity)
                 }
-                .padding(20)
-                .padding(.bottom, 80)
+                .padding(.horizontal, 20)
+                .padding(.top, 12)
             } else {
                 ScrollView {
                     VStack(spacing: 14) {
@@ -114,6 +116,8 @@ struct HomeView: View {
                             Text("Pro の曲を今夜だけ")
                                 .font(Theme.caption)
                                 .foregroundStyle(Theme.gold)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.7)
                         }
                         StarRow(stars: app.progress.stars(for: song.id), size: 12)
                     }
@@ -150,6 +154,8 @@ struct HomeView: View {
                 HStack(spacing: 3) {
                     if !app.isPro { Image(systemName: "lock.fill").font(.system(size: 10, weight: .bold)) }
                     Text("練習")
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
                 }
                 .font(Theme.label)
                 .foregroundStyle(Theme.cream)
@@ -168,10 +174,14 @@ struct HomeView: View {
                 Text("この冬の編みもの")
                     .font(Theme.label)
                     .foregroundStyle(Theme.cream)
-                Spacer()
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.75)
+                Spacer(minLength: 6)
                 Text("\(app.progress.best.count) 枚・\(app.progress.totalStitches) 目")
                     .font(Theme.number(13))
                     .foregroundStyle(Theme.creamSoft)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.7)
             }
             HStack(spacing: 0) {
                 ForEach(0..<14, id: \.self) { i in

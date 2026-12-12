@@ -52,6 +52,26 @@ struct LaneDrawing {
         rod.closeSubpath()
         ctx.fill(rod, with: .linearGradient(Gradient(colors: [Theme.wood, Theme.woodDark]),
                                             startPoint: CGPoint(x: 0, y: midY - rodH / 2), endPoint: CGPoint(x: 0, y: midY + rodH / 2)))
+        // 右下の毛糸玉から編み棒へ渡る糸（飾り）
+        let ballC = CGPoint(x: size.width - 34, y: size.height - 30)
+        var thread = Path()
+        thread.move(to: CGPoint(x: ballC.x - 8, y: ballC.y - 14))
+        thread.addQuadCurve(to: CGPoint(x: hitX + 4, y: midY + rodH / 2),
+                            control: CGPoint(x: size.width * 0.55, y: size.height * 0.98))
+        ctx.stroke(thread, with: .color(Theme.berry.opacity(0.75)), style: StrokeStyle(lineWidth: 3, lineCap: .round))
+        let ball = Path(ellipseIn: CGRect(x: ballC.x - 22, y: ballC.y - 22, width: 44, height: 44))
+        ctx.fill(ball, with: .color(Theme.berry))
+        for k in 0..<4 {
+            var arc = Path()
+            arc.addArc(center: CGPoint(x: ballC.x - 30 + CGFloat(k) * 9, y: ballC.y - 4), radius: 26,
+                       startAngle: .degrees(-55), endAngle: .degrees(55), clockwise: false)
+            var clipped = ctx
+            clipped.clip(to: ball)
+            clipped.stroke(arc, with: .color(.black.opacity(0.22)), lineWidth: 3)
+        }
+        // 上の段の目安：これから編む段の小さな見本（12 目）
+        drawRowGuide(&ctx, size: size)
+
         // 拍の刻み（木目）
         let firstBeat = Int(((time - Self.tail) / spb).rounded(.down))
         let lastBeat = Int(((time + Self.lead) / spb).rounded(.up))
@@ -104,6 +124,29 @@ struct LaneDrawing {
             var c = ctx
             c.opacity = alpha
             drawMark(&c, kind: note.kind, at: CGPoint(x: x, y: y), dim: result == .hole)
+        }
+    }
+
+    /// いま編んでいる段の 12 目（編んだ目は塗り、これからの目は輪郭）。上の余白に小さく
+    private func drawRowGuide(_ ctx: inout GraphicsContext, size: CGSize) {
+        let next = session.results.firstIndex(where: { $0 == nil }) ?? chart.notes.count
+        let row = min(next / Rules.width, chart.rows - 1)
+        let cell: CGFloat = min(16, (size.width - 40) / CGFloat(Rules.width))
+        let x0 = (size.width - cell * CGFloat(Rules.width)) / 2
+        let y = 14.0
+        for c in 0..<Rules.width {
+            let i = row * Rules.width + c
+            guard i < chart.stitches.count else { break }
+            let st = chart.stitches[i]
+            let r = CGRect(x: x0 + CGFloat(c) * cell + 2, y: y, width: cell - 4, height: cell - 4)
+            let done = i < session.results.count && session.results[i] != nil
+            let color: Color = st.contrast ? Theme.cream : Theme.berry
+            if done {
+                let hole = session.results[i] == .hole
+                ctx.fill(Path(roundedRect: r, cornerRadius: 3), with: .color(hole ? Theme.night : color))
+            } else {
+                ctx.stroke(Path(roundedRect: r, cornerRadius: 3), with: .color(color.opacity(i == next ? 1 : 0.45)), lineWidth: i == next ? 2 : 1)
+            }
         }
     }
 

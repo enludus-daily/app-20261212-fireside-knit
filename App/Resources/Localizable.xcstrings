@@ -6,7 +6,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld sweaters · %lld stitches"
+            "value": "Sweaters %lld · Stitches %lld"
           }
         }
       }
@@ -16,7 +16,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld sweaters · %lld without a single hole"
+            "value": "Sweaters %lld · Hole-free %lld"
           }
         }
       }
@@ -826,7 +826,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld stars"
+            "value": "Stars: %lld"
           }
         }
       }
@@ -876,7 +876,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Fireside room. %lld sweaters on the line"
+            "value": "Fireside room. Sweaters on the line: %lld"
           }
         }
       }
@@ -1006,7 +1006,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld holes"
+            "value": "Holes: %lld"
           }
         }
       }
@@ -1016,7 +1016,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld holes. Land on the beat and they'll close up"
+            "value": "Holes: %lld. Land right on the beat and they'll close up"
           }
         }
       }
@@ -1136,7 +1136,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Practice · ♩%lld · won't unravel"
+            "value": "Practice · ♩%lld"
           }
         }
       }
