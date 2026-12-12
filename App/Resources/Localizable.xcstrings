@@ -1,42 +1,1322 @@
 {
   "sourceLanguage": "ja",
   "strings": {
-    "はじめる": {
+    "%lld 枚・%lld 目": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "%lld sweaters · %lld stitches"
           }
         }
       }
     },
-    "リセット": {
+    "%lld 枚・穴ひとつない 1 枚は %lld 枚": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "%lld sweaters · %lld without a single hole"
           }
         }
       }
     },
-    "1 たす": {
+    "%lld 目": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "%lld stitches"
           }
         }
       }
     },
-    "回数 %lld": {
+    "%lld 秒": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "%lld sec"
+          }
+        }
+      }
+    },
+    "1 回の買い切り。広告なし。家族で共有できます。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase. No ads. Family Sharing."
+          }
+        }
+      }
+    },
+    "10 曲・Pro で 30 曲": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "10 songs · 30 with Pro"
+          }
+        }
+      }
+    },
+    "3 つの編み方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three stitches"
+          }
+        }
+      }
+    },
+    "30 曲": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 songs"
+          }
+        }
+      }
+    },
+    "Pro と遊び方": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro & help"
+          }
+        }
+      }
+    },
+    "Pro にする %@（買い切り）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Pro for %@ (one-time)"
+          }
+        }
+      }
+    },
+    "Pro について": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About Pro"
+          }
+        }
+      }
+    },
+    "Pro の曲を今夜だけ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro song, free tonight"
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "Pro を使っています。ありがとうございます": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro. Thank you!"
+          }
+        }
+      }
+    },
+    "ありがとうございます。30 曲が開きました": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you! All 30 songs are open"
+          }
+        }
+      }
+    },
+    "いつも「おそい」と出るなら + に、イヤホンで音が遅れるときも + に": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you keep landing late, or your earbuds lag, move it toward +"
+          }
+        }
+      }
+    },
+    "いまは購入できません。通信を確かめて、あとでもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now. Check your connection and try again later"
+          }
+        }
+      }
+    },
+    "からし × こげ茶": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mustard × Cocoa"
+          }
+        }
+      }
+    },
+    "この 14 日で編んだ日 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knitted on %lld of the last 14 days"
+          }
+        }
+      }
+    },
+    "この冬の編みもの": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This winter's knitting"
+          }
+        }
+      }
+    },
+    "すもも × 金": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plum × Gold"
+          }
+        }
+      }
+    },
+    "ずれた目は穴になって残る。穴が 1 割を超えるとほどけて最初から。記録はこの端末の中だけに残ります。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Missed stitches stay as holes. If more than 1 in 10 are holes, it unravels and you start over. Your records stay on this device."
+          }
+        }
+      }
+    },
+    "ずれると穴、穴が増えるとほつれる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miss and it's a hole. Too many, it unravels"
+          }
+        }
+      }
+    },
+    "だんろの編みもの": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fireside Knit"
+          }
+        }
+      }
+    },
+    "だんろの編みもの Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fireside Knit Pro"
+          }
+        }
+      }
+    },
+    "つぎへ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "つづける": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resume"
+          }
+        }
+      }
+    },
+    "どの目もそろった。暖炉の前で、いちばんの 1 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every stitch in line. Your best sweater by the fire"
+          }
+        }
+      }
+    },
+    "はじめから": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart"
+          }
+        }
+      }
+    },
+    "ばら × ミルク": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rose × Milk"
+          }
+        }
+      }
+    },
+    "ひと休み": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taking a break"
+          }
+        }
+      }
+    },
+    "ぴったり": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfect"
+          }
+        }
+      }
+    },
+    "ふつう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "ふつう・♩%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal · ♩%lld"
+          }
+        }
+      }
+    },
+    "ほつれた…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "It unraveled…"
+          }
+        }
+      }
+    },
+    "ほつれない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Won't unravel"
+          }
+        }
+      }
+    },
+    "ほつれまで": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holes left"
+          }
+        }
+      }
+    },
+    "ほつれまで %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld holes until it unravels"
+          }
+        }
+      }
+    },
+    "ほどいて編みなおす": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unpick and knit again"
+          }
+        }
+      }
+    },
+    "まだ 1 枚もありません": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No sweaters yet"
+          }
+        }
+      }
+    },
+    "むずかしい": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard"
+          }
+        }
+      }
+    },
+    "むずかしい・♩%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hard · ♩%lld"
+          }
+        }
+      }
+    },
+    "もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Again"
+          }
+        }
+      }
+    },
+    "もう一度読み込む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      }
+    },
+    "もみの葉 × 生成り": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fir × Cream"
+          }
+        }
+      }
+    },
+    "やさしい": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy"
+          }
+        }
+      }
+    },
+    "やさしい・♩%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Easy · ♩%lld"
+          }
+        }
+      }
+    },
+    "よし": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Good"
+          }
+        }
+      }
+    },
+    "れんぞく": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Best streak"
+          }
+        }
+      }
+    },
+    "れんぞく %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streak %lld"
+          }
+        }
+      }
+    },
+    "わたしの冬服": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My winter sweater"
+          }
+        }
+      }
+    },
+    "オートミール × 赤": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oatmeal × Red"
+          }
+        }
+      }
+    },
+    "スワイプ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe"
+          }
+        }
+      }
+    },
+    "スワイプ＝色替え": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe = color"
+          }
+        }
+      }
+    },
+    "セーター：%lld 目、穴 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sweater: %lld stitches, %lld holes"
+          }
+        }
+      }
+    },
+    "タイミング": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timing"
+          }
+        }
+      }
+    },
+    "タップ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap"
+          }
+        }
+      }
+    },
+    "タップは表目、長押しは裏目のこぶ、スワイプは色替え。色替えのところで模様が浮かぶ。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap for a knit stitch, hold for a purl bump, swipe to switch colors. The pattern appears where the colors change."
+          }
+        }
+      }
+    },
+    "タップ＝表目": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap = knit"
+          }
+        }
+      }
+    },
+    "プライバシー": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "今夜の一曲": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's song"
+          }
+        }
+      }
+    },
+    "今夜の一曲は、Pro の曲も無料": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's song is free, even a Pro one"
+          }
+        }
+      }
+    },
+    "今夜の一曲をもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit tonight's song again"
+          }
+        }
+      }
+    },
+    "今夜の一曲を編みあげると、ここに並びます。穴のある 1 枚も、その夜の記録": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish tonight's song and it hangs here. Even a sweater with holes is a memory of that night"
+          }
+        }
+      }
+    },
+    "今夜の一曲を編む": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit tonight's song"
+          }
+        }
+      }
+    },
+    "今夜の一曲・編みあげた": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight's song · done"
+          }
+        }
+      }
+    },
+    "仕上がった！": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished!"
+          }
+        }
+      }
+    },
+    "仕上げた冬服は、ここに干される": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finished sweaters hang here"
+          }
+        }
+      }
+    },
+    "冬じゅう編める。1 回の買い切りで、ずっと": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit all winter. One purchase, yours to keep"
+          }
+        }
+      }
+    },
+    "冬服の棚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wardrobe"
+          }
+        }
+      }
+    },
+    "効果音": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound effects"
+          }
+        }
+      }
+    },
+    "北欧のばら・アランの縄・ふくろうの夜など 20 曲と、その模様": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20 more songs and patterns, like Nordic Rose, Cable Twist and Owl Night"
+          }
+        }
+      }
+    },
+    "叩く時刻の調整": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timing offset"
+          }
+        }
+      }
+    },
+    "夜の紺 × 雪": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midnight × Snow"
+          }
+        }
+      }
+    },
+    "夜の紺 × 雪、すもも × 金、ばら × ミルクなど": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Midnight × Snow, Plum × Gold, Rose × Milk and more"
+          }
+        }
+      }
+    },
+    "復元できる購入が見つかりません": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchases to restore"
+          }
+        }
+      }
+    },
+    "承認を待っています": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval"
+          }
+        }
+      }
+    },
+    "拍に合わせて 1 目ずつ。輪に印が重なった瞬間に叩く。ずれると目が飛んで穴になる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One stitch per beat. Tap when a mark meets the ring. Miss, and the stitch drops into a hole"
+          }
+        }
+      }
+    },
+    "拍に合わせて、1 目ずつ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One stitch per beat"
+          }
+        }
+      }
+    },
+    "拍に合わせて、冬服を 1 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit a sweater to the beat"
+          }
+        }
+      }
+    },
+    "振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "日によって Pro の曲が選ばれる。買う前に 1 曲ためせる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Some nights it's a Pro song, so you can try one before buying"
+          }
+        }
+      }
+    },
+    "星 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld stars"
+          }
+        }
+      }
+    },
+    "暖炉の前で、曲を聞きながらセーターを編む。印が輪に重なった瞬間に叩くと、1 目編める。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit a sweater by the fire as the music plays. Tap the moment a mark meets the ring to knit one stitch."
+          }
+        }
+      }
+    },
+    "暖炉の前に座る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sit by the fire"
+          }
+        }
+      }
+    },
+    "暖炉の前へ戻る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to the fire"
+          }
+        }
+      }
+    },
+    "暖炉の火は消えません。つづきから編めます": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The fire's still going. Pick up where you left off"
+          }
+        }
+      }
+    },
+    "暖炉の部屋。物干しに %lld 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fireside room. %lld sweaters on the line"
+          }
+        }
+      }
+    },
+    "曲": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Music"
+          }
+        }
+      }
+    },
+    "曲が 10 → 30": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Songs: 10 → 30"
+          }
+        }
+      }
+    },
+    "曲の棚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Songs"
+          }
+        }
+      }
+    },
+    "木いちご × 生成り": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Berry × Cream"
+          }
+        }
+      }
+    },
+    "止める": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pause"
+          }
+        }
+      }
+    },
+    "毛糸の色": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarn colors"
+          }
+        }
+      }
+    },
+    "毛糸の色 3 → 8": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yarn colors: 3 → 8"
+          }
+        }
+      }
+    },
+    "炭 × 生成り": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charcoal × Cream"
+          }
+        }
+      }
+    },
+    "物干しにかける": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hang it up"
+          }
+        }
+      }
+    },
+    "物干しに新しい 1 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New sweater on the line"
+          }
+        }
+      }
+    },
+    "目がとんだ": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dropped"
+          }
+        }
+      }
+    },
+    "穴": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Holes"
+          }
+        }
+      }
+    },
+    "穴 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld holes"
+          }
+        }
+      }
+    },
+    "穴 %lld つ。ぴったりの拍で、穴は消せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld holes. Land on the beat and they'll close up"
+          }
+        }
+      }
+    },
+    "穴が %lld を超えると、ほどけてしまう。足踏みの「とん」に合わせて、もう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More than %lld holes and it comes apart. Follow the thump of the beat and try again"
+          }
+        }
+      }
+    },
+    "穴なし": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No holes"
+          }
+        }
+      }
+    },
+    "穴ひとつない 1 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not a single hole"
+          }
+        }
+      }
+    },
+    "糸をかける": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cast on"
+          }
+        }
+      }
+    },
+    "糸を用意しています…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Winding the yarn…"
+          }
+        }
+      }
+    },
+    "続けて編んだ日 %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld-day knitting streak"
+          }
+        }
+      }
+    },
+    "編む所。タップで表目、長押しで裏目、スワイプで色替え": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knitting area. Tap to knit, hold to purl, swipe to switch colors"
+          }
+        }
+      }
+    },
+    "編んだ目": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stitches knitted"
+          }
+        }
+      }
+    },
+    "練習": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice"
+          }
+        }
+      }
+    },
+    "練習の 1 枚": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice piece"
+          }
+        }
+      }
+    },
+    "練習の 1 枚は棚にかけません。本番で、物干しにかけよう": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice pieces don't go on the line. Knit it for real to hang it up"
+          }
+        }
+      }
+    },
+    "練習・♩%lld・ほつれない": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice · ♩%lld · won't unravel"
+          }
+        }
+      }
+    },
+    "練習（ゆっくり・ほつれない）": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Practice (slower, never unravels)"
+          }
+        }
+      }
+    },
+    "色替え": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Color"
+          }
+        }
+      }
+    },
+    "表目": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Knit"
+          }
+        }
+      }
+    },
+    "裏目": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purl"
+          }
+        }
+      }
+    },
+    "見せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      }
+    },
+    "記録は、この端末の中だけに保存します。外に送らず、広告も解析もありません。曲と効果音は、このアプリの中で合成しています。": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your records are saved only on this device. Nothing is sent anywhere, and there are no ads or analytics. All music and sounds are synthesized inside the app."
+          }
+        }
+      }
+    },
+    "設定": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読み込み中…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "購入できませんでした。時間をおいてもう一度": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase failed. Please try again later"
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "購入を復元しました": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases restored"
+          }
+        }
+      }
+    },
+    "速さ 4 分の 3。むずかしい曲の、つまずく所だけをくり返せる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Three-quarter speed. Drill the tricky parts of hard songs"
+          }
+        }
+      }
+    },
+    "遊び方をもう一度見る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show how to play again"
+          }
+        }
+      }
+    },
+    "部屋へ戻る": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Back to the room"
+          }
+        }
+      }
+    },
+    "長押し": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold"
+          }
+        }
+      }
+    },
+    "長押し＝裏目": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hold = purl"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "音と振動": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound & haptics"
           }
         }
       }

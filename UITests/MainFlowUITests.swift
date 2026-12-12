@@ -14,9 +14,11 @@ enum MainFlow {
 
     /// 1 操作ずつ。各操作のあとに撮る。
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .tap("main.daily"),
+        .tap("main.start"),
+        .tap("main.hang"),
+        .tap("main.wardrobe"),
+        .tap("main.wardrobe.knit"),
     ]
 }
 

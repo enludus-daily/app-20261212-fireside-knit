@@ -1,0 +1,21 @@
+{
+  "identifier" : "B3E1C0DE-0034-4BE1-A000-000000000034",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "480",
+      "familyShareable" : true,
+      "internalID" : "6743200034",
+      "localizations" : [
+        { "description" : "30 曲と模様・練習・毛糸の色 8", "displayName" : "だんろの編みもの Pro", "locale" : "ja" },
+        { "description" : "30 songs & patterns, practice, 8 yarns", "displayName" : "Fireside Knit Pro", "locale" : "en_US" }
+      ],
+      "productID" : "com.enludus.daily.034.pro",
+      "referenceName" : "Pro",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false, "_locale" : "ja", "_storefront" : "JPN", "_storeKitErrors" : [] },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}
