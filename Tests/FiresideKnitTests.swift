@@ -173,7 +173,8 @@ struct JudgingTests {
 
     @Test func swipeBecomesSwap() {
         let n = chart.notes.first { $0.kind == .swap }!
-        var s = KnitSession(chart: chart)
+        // 前の目を飛ばすとほつれるので、ほつれない練習で確かめる
+        var s = KnitSession(chart: chart, unravels: false)
         _ = s.tick(at: n.time - 0.3)
         s.press(at: n.time + 0.02)
         let r5 = s.drag(distance: 10)
