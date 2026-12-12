@@ -13,6 +13,9 @@ struct Song: Identifiable, Sendable, Hashable {
     /// 12 目 × 10 段（上の段から。# は差し色、p は裏目）
     let motif: [String]
 
+    /// 編む順の目（模様から作る。何度も使うので 1 度だけ作る）
+    var stitches: [Stitch] { Catalog.stitches[id - 1] }
+
     /// 11 曲目からは Pro
     var isPro: Bool { id > Catalog.freeCount }
 
@@ -74,6 +77,9 @@ enum YarnPalette: Int, Codable, CaseIterable, Identifiable, Sendable {
 
 enum Catalog {
     static let freeCount = 10
+
+    /// 曲ごとの目（起動時に 1 度だけ作る）
+    static let stitches: [[Stitch]] = songs.map { Chart.stitches(motif: $0.motif) }
 
     static func song(_ id: Int) -> Song { songs.first { $0.id == id } ?? songs[0] }
 

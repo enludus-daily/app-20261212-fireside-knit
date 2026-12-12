@@ -318,7 +318,7 @@ struct MotifPreview: View {
 
     var body: some View {
         Canvas { ctx, size in
-            let stitches = Chart.stitches(motif: song.motif)
+            let stitches = song.stitches
             let rows = stitches.count / Rules.width
             let s = min(size.width / CGFloat(Rules.width), size.height / CGFloat(rows))
             let x0 = (size.width - s * CGFloat(Rules.width)) / 2

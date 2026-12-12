@@ -52,7 +52,7 @@ struct RoomScene: View {
                 VStack(spacing: 0) {
                     // 洗濯ばさみ
                     RoundedRectangle(cornerRadius: 2).fill(Theme.wood).frame(width: 6, height: 12)
-                    SweaterView(stitches: Chart.stitches(motif: Catalog.song(sweater.songID).motif), results: sweater.results, palette: sweater.palette)
+                    SweaterView(stitches: Catalog.song(sweater.songID).stitches, results: sweater.results, palette: sweater.palette)
                         .frame(width: 64, height: 58)
                         .offset(y: -6)
                 }

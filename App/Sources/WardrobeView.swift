@@ -84,7 +84,7 @@ struct WardrobeView: View {
     private func card(_ sweater: Sweater) -> some View {
         let song = Catalog.song(sweater.songID)
         return VStack(spacing: 6) {
-            SweaterView(stitches: Chart.stitches(motif: song.motif), results: sweater.results, palette: sweater.palette)
+            SweaterView(stitches: song.stitches, results: sweater.results, palette: sweater.palette)
                 .frame(height: 120)
             Text(song.title(locale))
                 .font(Theme.label)

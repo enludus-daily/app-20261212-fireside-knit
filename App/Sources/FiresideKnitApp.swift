@@ -4,6 +4,13 @@ import SwiftUI
 struct FiresideKnitApp: App {
     @State private var app = AppModel()
 
+    init() {
+        // UI テスト（-uiTestFresh）では画面の切り替えの動きを止める（遅いシミュレータで「押せない」と誤って落ちないように）
+        if ProcessInfo.processInfo.arguments.contains("-uiTestFresh") {
+            UIView.setAnimationsEnabled(false)
+        }
+    }
+
     var body: some Scene {
         WindowGroup {
             RootView()
@@ -37,6 +44,9 @@ struct RootView: View {
                     OnboardingView()
                 }
             }
+        }
+        .transaction { t in
+            if app.options.calm { t.disablesAnimations = true }
         }
         .sheet(isPresented: $app.showPaywall) { PaywallView() }
         .sheet(isPresented: $app.showSettings) { SettingsView() }
