@@ -68,10 +68,17 @@ struct SweaterView: View {
         ctx.fill(outline, with: .color(main.opacity(0.22)))
         ctx.stroke(outline, with: .color(Theme.cream.opacity(0.3)), style: StrokeStyle(lineWidth: 1.2, dash: [3, 4]))
 
-        // 襟
-        var collar = Path()
-        collar.addArc(center: CGPoint(x: body.midX, y: body.minY - s * 0.1), radius: s * 2.2, startAngle: .degrees(200), endAngle: .degrees(340), clockwise: false)
-        ctx.stroke(collar, with: .color(main.opacity(0.7)), style: StrokeStyle(lineWidth: s * 0.7, lineCap: .round))
+        // 襟（丸首。身ごろの上にのぞくゴム編みの輪と、首の開き）
+        let collar = CGRect(x: body.midX - s * 2.6, y: body.minY - s * 0.95, width: s * 5.2, height: s * 1.9)
+        ctx.fill(Path(ellipseIn: collar), with: .color(main.opacity(0.85)))
+        for k in 0..<9 {
+            let x = collar.minX + collar.width * CGFloat(k + 1) / 10
+            var rib = Path()
+            rib.move(to: CGPoint(x: x, y: collar.minY + s * 0.12))
+            rib.addLine(to: CGPoint(x: x, y: collar.minY + s * 0.5))
+            ctx.stroke(rib, with: .color(.black.opacity(0.2)), lineWidth: max(0.6, s * 0.06))
+        }
+        ctx.fill(Path(ellipseIn: collar.insetBy(dx: s * 0.6, dy: s * 0.45)), with: .color(Theme.night.opacity(0.85)))
 
         // 目
         var lastRow = -1
@@ -81,9 +88,10 @@ struct SweaterView: View {
                               y: body.maxY - CGFloat(st.row + 1) * s,
                               width: s, height: s)
             guard let r else {
-                // 下書きの点
-                ctx.fill(Path(ellipseIn: CGRect(x: cell.midX - s * 0.07, y: cell.midY - s * 0.07, width: s * 0.14, height: s * 0.14)),
-                         with: .color(Theme.cream.opacity(0.18)))
+                // 下書き：これから編む模様を淡い点で見せる（差し色は大きく）
+                let dot = st.contrast ? s * 0.16 : s * 0.07
+                ctx.fill(Path(ellipseIn: CGRect(x: cell.midX - dot, y: cell.midY - dot, width: dot * 2, height: dot * 2)),
+                         with: .color(st.contrast ? palette.contrast.opacity(0.45) : Theme.cream.opacity(0.18)))
                 continue
             }
             lastRow = max(lastRow, st.row)
