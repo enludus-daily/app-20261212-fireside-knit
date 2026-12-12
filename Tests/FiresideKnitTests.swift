@@ -128,21 +128,27 @@ struct JudgingTests {
         let n = first(.knit)
         _ = s.tick(at: n.time - 0.01)
         s.press(at: n.time + 0.03)
-        #expect(s.release(at: n.time + 0.08)?.judgment == .perfect)
+        let r1 = s.release(at: n.time + 0.08)
+
+        #expect(r1?.judgment == .perfect)
     }
 
     @Test func slightlyLateIsGood() {
         var s = KnitSession(chart: chart)
         let n = first(.knit)
         s.press(at: n.time + 0.07)
-        #expect(s.release(at: n.time + 0.1)?.judgment == .good)
+        let r2 = s.release(at: n.time + 0.1)
+
+        #expect(r2?.judgment == .good)
     }
 
     @Test func tooLateIsAHole() {
         var s = KnitSession(chart: chart)
         let n = first(.knit)
         s.press(at: n.time + 0.12)
-        #expect(s.release(at: n.time + 0.15)?.judgment == .hole)
+        let r3 = s.release(at: n.time + 0.15)
+
+        #expect(r3?.judgment == .hole)
     }
 
     @Test func wrongStitchIsAHole() {
@@ -150,7 +156,9 @@ struct JudgingTests {
         let n = first(.purl)
         _ = s.tick(at: n.time - 0.3)
         s.press(at: n.time)
-        #expect(s.release(at: n.time + 0.05)?.judgment == .hole)
+        let r4 = s.release(at: n.time + 0.05)
+
+        #expect(r4?.judgment == .hole)
     }
 
     @Test func holdingBecomesPurl() {
@@ -168,14 +176,20 @@ struct JudgingTests {
         var s = KnitSession(chart: chart)
         _ = s.tick(at: n.time - 0.3)
         s.press(at: n.time + 0.02)
-        #expect(s.drag(distance: 10) == nil)
-        #expect(s.drag(distance: 30)?.judgment == .perfect)
+        let r5 = s.drag(distance: 10)
+
+        #expect(r5 == nil)
+        let r6 = s.drag(distance: 30)
+
+        #expect(r6?.judgment == .perfect)
     }
 
     @Test func strayTapFarFromAnyStitchIsIgnored() {
         var s = KnitSession(chart: chart)
         s.press(at: 0.3)
-        #expect(s.release(at: 0.35) == nil)
+        let r7 = s.release(at: 0.35)
+
+        #expect(r7 == nil)
         #expect(s.judgedCount == 0)
     }
 
@@ -273,9 +287,12 @@ struct ProgressTests {
         var p = Progress()
         let rough = session(1, sigma: 0.06, seed: 3)
         let clean = session(1, sigma: 0.0, seed: 3)
-        #expect(p.record(rough, songID: 1, difficulty: .normal, palette: .berry, day: 10, isDaily: false))
-        #expect(p.record(clean, songID: 1, difficulty: .normal, palette: .pine, day: 11, isDaily: true))
-        #expect(!p.record(rough, songID: 1, difficulty: .normal, palette: .berry, day: 12, isDaily: false))
+        let first = p.record(rough, songID: 1, difficulty: .normal, palette: .berry, day: 10, isDaily: false)
+        let better = p.record(clean, songID: 1, difficulty: .normal, palette: .pine, day: 11, isDaily: true)
+        let worse = p.record(rough, songID: 1, difficulty: .normal, palette: .berry, day: 12, isDaily: false)
+        #expect(first)
+        #expect(better)
+        #expect(!worse)
         #expect(p.sweater(1, .normal)?.holes == 0)
         #expect(p.sweater(1, .normal)?.palette == .pine)
         #expect(p.dailyDone == [11])
@@ -287,7 +304,8 @@ struct ProgressTests {
         let chart = Catalog.song(1).chart(.normal)
         var s = KnitSession(chart: chart)
         _ = s.tick(at: chart.duration)
-        #expect(!p.record(s, songID: 1, difficulty: .normal, palette: .berry, day: 3, isDaily: true))
+        let hung = p.record(s, songID: 1, difficulty: .normal, palette: .berry, day: 3, isDaily: true)
+        #expect(!hung)
         #expect(p.best.isEmpty)
         #expect(p.unravelCount == 1)
         #expect(p.knitDays.isEmpty)
