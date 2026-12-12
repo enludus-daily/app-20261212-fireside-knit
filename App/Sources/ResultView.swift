@@ -8,6 +8,7 @@ struct ResultPanel: View {
     let model: PlayModel
     @State private var shown = false
     @State private var loosen = 0.0
+    @State private var unravelStart: Date?
     @State private var shareImage: UIImage?
 
     private var session: KnitSession { model.session }
@@ -27,8 +28,11 @@ struct ResultPanel: View {
                             .foregroundStyle(Theme.cream.opacity(0.92))
                             .multilineTextAlignment(.center)
                             .fixedSize(horizontal: false, vertical: true)
-                        SweaterView(stitches: model.chart.stitches, results: session.results, palette: app.palette, loosen: loosen)
-                            .frame(height: 230)
+                        TimelineView(.animation(minimumInterval: nil, paused: unravelStart == nil)) { timeline in
+                            SweaterView(stitches: model.chart.stitches, results: session.results, palette: app.palette,
+                                        loosen: currentLoosen(at: timeline.date))
+                        }
+                        .frame(height: 230)
                             .scaleEffect(shown || reduceMotion ? 1 : 0.85)
                         if session.isCleared {
                             StarRow(stars: session.stars, size: 28)
@@ -56,6 +60,19 @@ struct ResultPanel: View {
             .frame(maxWidth: 600)
         }
         .onAppear(perform: appear)
+    }
+
+    /// ほつれの動き：1.4 秒で上の段からほどけて落ちる（ease-in）。終わったら止める
+    private func currentLoosen(at date: Date) -> Double {
+        guard let start = unravelStart else { return loosen }
+        let k = min(1, max(0, date.timeIntervalSince(start) / 1.4))
+        if k >= 1 {
+            Task { @MainActor in
+                loosen = 1
+                unravelStart = nil
+            }
+        }
+        return k * k
     }
 
     private var title: LocalizedStringKey {
@@ -137,9 +154,7 @@ struct ResultPanel: View {
             loosen = session.unraveled ? 0.55 : 0
         } else {
             withAnimation(.spring(response: 0.45, dampingFraction: 0.6)) { shown = true }
-            if session.unraveled {
-                withAnimation(.easeIn(duration: 1.4).delay(0.2)) { loosen = 1 }
-            }
+            if session.unraveled { unravelStart = Date().addingTimeInterval(0.2) }
         }
         if session.isCleared && !model.calm {
             let card = ShareCard(song: model.song, chart: model.chart, results: session.results, stars: session.stars,

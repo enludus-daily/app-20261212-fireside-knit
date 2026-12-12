@@ -2,7 +2,7 @@ import SwiftUI
 
 /// セーターの身ごろ（自作の Canvas）。表目は V の字の 2 本の足、裏目は横のこぶ、目が飛ぶと穴と垂れた糸。
 /// まだ編んでいない目は点線の下書き。編み棒は、いま編んでいる段の上に渡る
-struct SweaterView: View, Animatable {
+struct SweaterView: View {
     let stitches: [Stitch]
     /// 目ごとの判定（まだなら nil）。stitches より短くてよい
     let results: [Judgment?]
@@ -11,11 +11,6 @@ struct SweaterView: View, Animatable {
     var showNeedle = false
     /// ほつれ（0…1）。上の段からほどけて落ちる
     var loosen: Double = 0
-
-    var animatableData: Double {
-        get { loosen }
-        set { loosen = newValue }
-    }
 
     var rows: Int { max(1, stitches.count / Rules.width) }
 

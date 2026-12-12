@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
+  "name": "だんろの編みもの",
+  "subtitle": "拍に合わせてセーターを編む",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "MUSIC",
   "supportUrl": "https://github.com/enludus-daily/app-20261212-fireside-knit/issues",
   "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261212-fireside-knit/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "keywords": "リズムゲーム,編み物,セーター,ニット,音ゲー,毛糸,模様,暖炉,冬,タップ,音楽,カジュアル",
+  "promotionalText": "暖炉の前で、曲の拍に合わせて 1 目ずつ。ぴったりなら模様がそろい、ずれると穴が残る。今夜の一曲で、冬服をもう 1 枚。",
+  "description": "暖炉の前で、曲の拍に合わせてセーターを編むリズムゲームです。\n\n■ 遊び方\n・流れてくる印が編み棒の先の輪に重なった瞬間に叩くと、1 目編めます\n・タップは表目、長押しは裏目、スワイプは色替え。色替えのところで模様が浮かびます\n・ぴったり（±40ms）、よし（±90ms）。ずれた目は穴になって、仕上がった服に残ります\n・穴が 1 割を超えると、ほどけて最初から\n\n■ 毎晩の楽しみ\n・今夜の一曲：日付で選ばれる 1 曲。Pro の曲の日も無料で編めます\n・続けて編んだ日と、この冬の 14 日の記録\n・仕上がった 1 枚は物干しにかかり、冬服の棚に並びます（穴もそのまま）\n\n■ 中身\n・30 曲（無料 10 曲）。どの曲もアプリの中で合成した、オリジナルの曲です\n・雪の結晶・もみの木・トナカイ・アランの縄など、曲ごとの模様\n・やさしい・ふつう・むずかしいの 3 段\n\n■ Pro（買い切り）\n・曲と模様 10 → 30\n・練習（速さ 4 分の 3・ほつれない）\n・毛糸の色 3 → 8\n\n広告・ログイン・データの収集はありません。記録はこの端末の中だけに保存します。",
+  "whatToTest": "ホームの「今夜の一曲を編む」→「糸をかける」で 1 曲編む。タップ・長押し・スワイプの 3 つの編み方、穴が増えたときのほつれ、仕上がり後の「物干しにかける」と冬服の棚、設定の「叩く時刻の調整」、Pro の購入と復元（鍵のかかった曲・練習から）。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Fireside Knit",
+    "subtitle": "Rhythm game: knit to the beat",
+    "keywords": "rhythm,knitting,sweater,music,beat,tap,yarn,cozy,winter,pattern,casual,game",
+    "promotionalText": "Knit a sweater by the fire, one stitch per beat. Hit it right and the pattern lines up. Miss, and a hole stays in your sweater.",
+    "description": "A cozy rhythm game where you knit a sweater by the fire, one stitch per beat.\n\nHOW TO PLAY\n- Tap the moment a mark meets the ring at the tip of the needle to knit one stitch\n- Tap to knit, hold to purl, swipe to switch colors. The pattern appears where the colors change\n- Perfect (±40 ms) or Good (±90 ms). Missed stitches drop into holes that stay in the finished sweater\n- More than 1 in 10 stitches dropped, and it unravels\n\nEVERY NIGHT\n- Tonight's Song: one song a day, the same for everyone. Free even when it's a Pro song\n- Your knitting streak and the last 14 days\n- Finished sweaters hang on the line and fill your wardrobe, holes and all\n\nINSIDE\n- 30 original songs (10 free), all synthesized in the app\n- A pattern for every song: snowflakes, fir trees, reindeer, cables and more\n- Easy, Normal and Hard\n\nPRO (ONE-TIME PURCHASE)\n- Songs and patterns: 10 to 30\n- Practice mode: three-quarter speed, never unravels\n- Yarn colors: 3 to 8\n\nNo ads, no login, no data collection. Your records stay on this device."
   }
 }

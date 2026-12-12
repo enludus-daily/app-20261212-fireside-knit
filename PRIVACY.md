@@ -2,7 +2,18 @@
 
 - このアプリは、個人情報を含むデータを**集めません**。アカウントもありません。
 - アプリで作ったデータは、**お使いの iPhone の中だけ**に保存します。開発者や第三者のサーバーには送りません。
-- 広告・解析・トラッキングはありません。
+- 広告・解析・トラッキングはありません。マイクやカメラは使いません。曲と効果音はアプリの中で合成しています。
 - アプリを削除すると、保存したデータも消えます。
 
 お問い合わせ: https://github.com/enludus-daily/app-20261212-fireside-knit/issues
+
+---
+
+# Privacy Policy (Fireside Knit)
+
+- This app does **not collect** any data, personal or otherwise. There are no accounts.
+- Everything you make is stored **only on your iPhone**. Nothing is sent to the developer or any third party.
+- No ads, analytics or tracking. No microphone or camera. All music and sounds are synthesized inside the app.
+- Deleting the app deletes its data.
+
+Contact: https://github.com/enludus-daily/app-20261212-fireside-knit/issues
